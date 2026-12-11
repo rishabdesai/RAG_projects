@@ -1,0 +1,7 @@
+Project Name: Apex Commercial Tower
+Location: 452 Structural Way, Metro City
+Foundation Specification: Reinforced concrete deep-pile foundation extending 25 meters.
+Maximum Floor Load Capacity: 5.0 kN/m2 for office areas, 7.5 kN/m2 for mechanical equipment rooms.
+Concrete Grade: C40/50 self-compacting concrete used for all load-bearing columns.
+Safety Protocol: All engineers on site must wear Class 3 high-visibility safety vests and hard hats at all times.
+Permitting: City Building Code Approval #BC-2025-8891 valid through December 2027.
